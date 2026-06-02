@@ -31,9 +31,9 @@ const Buyer = () => (
 				<OverviewCards stats={overviewStats} />
 				<div className='buyer-grid'>
 					<ActiveProjects projects={projects} />
-					<div className='buyer-right'>
+					{/* <div className='buyer-right'>
 						<RecentMessages messages={messages} />
-					</div>
+					</div> */}
 				</div>
 			</div>
 		</main>

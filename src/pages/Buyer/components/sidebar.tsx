@@ -10,8 +10,8 @@ const menuItems = [
 	{ key: 'dashboard', label: 'Dashboard', icon: 'dashboard', href: '/buyer' },
 	{ key: 'active', label: 'Active Jobs', icon: 'briefcase', href: '/buyer/post-job' },
 	{ key: 'projects', label: 'Project Management', icon: 'project', href: '/buyer/projects' },
-	{ key: 'messages', label: 'Messages', icon: 'message', href: '/buyer/messages' },
-	{ key: 'freelancers', label: 'Freelancers', icon: 'users', href: '/buyer/freelancers' },
+	// { key: 'messages', label: 'Messages', icon: 'message', href: '/buyer/messages' },
+	// { key: 'freelancers', label: 'Freelancers', icon: 'users', href: '/buyer/freelancers' },
 ];
 
 const iconMap: Record<string, React.ReactNode> = {

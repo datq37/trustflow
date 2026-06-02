@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Test Freelancer",
+    "email": "test_freelancer_1780359458083@trustflow.com",
+    "role": "freelancer",
+    "password": "fd6ddc51e6677b27ddb8ae6ad5d59941ba71aea311fcf1f0edf6c2c55d47360f5624c20e71077e90c53e01b1f24b8168195c05c103aac570eddbd75da5d066bf",
+    "salt": "ff4e451afbfcae31e233098072f763c2",
+    "profile": {
+      "displayName": "Test Freelancer",
+      "email": "test_freelancer_1780359458083@trustflow.com",
+      "title": "Senior Blockchain & Fullstack Developer",
+      "bio": "Chuyên gia xây dựng hệ thống Smart Contract & AI-guided solutions.",
+      "avatarUrl": "",
+      "experience": "",
+      "category": "",
+      "skills": [
+        "Solidity",
+        "React",
+        "Node.js",
+        "Express",
+        "AI Integration"
+      ],
+      "languages": [],
+      "pricing": "Hourly",
+      "rate": "$50/hr"
+    }
+  }
+]
